@@ -1,0 +1,10 @@
+[project]
+name = "lanewatch"
+version = "1.0.0"
+description = "泳馆水质复采排班"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

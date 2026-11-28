@@ -1,0 +1,20 @@
+.shell {
+  display: grid;
+  grid-template-columns: 185px minmax(0,1.22fr) minmax(0,.8fr);
+  grid-template-areas: 'nav mast tools' 'nav metrics metrics' 'nav plot queue' 'nav detail queue' 'nav proof foot';
+  grid-auto-rows: min-content;
+  gap: 13px;
+  padding: clamp(18px,2.8vw,42px);
+  max-width: 1720px;
+  margin-inline: auto;
+}
+
+
+.swimlane { padding: 12px 0; display: grid; grid-template-columns: 66px 1fr; align-items: start; border-bottom: 1px solid var(--line); }
+.swimlane strong { padding: 6px 0; color: var(--muted); }
+.lane-spots { display: flex; gap: 6px; flex-wrap: wrap; }
+.plot-panel { border-top: 3px solid var(--accent); }
+.nav { padding: 23px 15px 15px 0; display: grid; gap: 22px; align-content: start; border-right: 1px solid var(--line); }
+.kpi { background: #132138; border-top: 2px solid #365d93; }
+.tools { justify-self: end; }
+.detail-panel { background: #141f33; }

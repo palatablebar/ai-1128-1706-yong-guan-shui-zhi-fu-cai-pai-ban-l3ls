@@ -1,0 +1,33 @@
+:root {
+  --bg: #10182c;
+  --surface: #182640;
+  --ink: #e7edfb;
+  --muted: #b0c4e5;
+  --accent: #68a4ff;
+  --on-accent: #121e34;
+  --good: #56e2c8;
+  --warn: #ffaa93;
+  --line: #30486c;
+  --wash: #203653;
+  --on-good: #10182c;
+  --radius: 4px;
+  --font-body: "Avenir Next";
+  --font-head: "Avenir Next";
+  --h1: 58px;
+  --h2: 18px;
+  --heading-weight: 820;
+  --metric-ink: #68a4ff;
+  --pad: 15px;
+  --metric-size: 28px;
+  --queue-height: 270px;
+}
+:root { color-scheme: dark; }
+
+.nav-note { color: var(--muted); }
+.mast { grid-area: mast; }
+.nav { grid-area: nav; }
+.footer { display: flex; justify-content: space-between; color: var(--muted); border-top: 2px solid #355685; padding-block: 8px; font-size: 12px; }
+.mast .desk { margin: 0 0 6px; color: var(--muted); font-size: 12px; font-weight: 720; text-transform: uppercase; letter-spacing: 0.000em; }
+h1 { margin: 0; font-family: var(--font-head), var(--font-body), sans-serif; font-size: clamp(30px,4.6vw,var(--h1)); line-height: 1.12; font-weight: var(--heading-weight); }
+h2 { margin: 0; font-family: var(--font-head), var(--font-body), sans-serif; font-size: var(--h2); }
+.footer { display: flex; justify-content: space-between; color: var(--muted); border-top: 1px solid var(--line); padding-block: 12px; font-size: 12px; }

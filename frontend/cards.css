@@ -1,0 +1,8 @@
+.panel { min-width: 0; padding: var(--pad); border: 1px solid #30466a; background: linear-gradient(168deg,#192b48,#13233c); border-radius: 1px; }
+.panel-head { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; margin-bottom: 24px; }
+.reading { text-align: right; font-weight: 680; }
+.details dl { display: grid; grid-template-columns: minmax(65px,0.620fr) minmax(100px,1.2fr); gap: 0 6px; margin: 0; }
+.details dt,.details dd { min-width: 0; margin: 0; padding: 5px 0; border-bottom: 1px solid #425e89; font-size: 12px; overflow-wrap: anywhere; }
+#issued { display: block; margin-top: 9px; color: var(--good); font-weight: 700; }
+#message { min-height: 1.4em; color: var(--muted); font-size: 12px; margin: 6px 0 0; }
+.empty { padding: 15px 7px; color: var(--muted); }
